@@ -21,6 +21,11 @@ Please note that the Application utilizes third-party services that have their o
 *   [Google Play Services](https://policies.google.com/terms)
 *   [Google Analytics for Firebase](https://www.google.com/analytics/terms/)
 *   [Firebase Crashlytics](https://firebase.google.com/terms/crashlytics)
+*   [Google Maps/Google Earth Additional Terms of Service](https://maps.google.com/help/terms_maps/)
+
+**Google Maps Features**
+
+The Application includes Google Maps features and content (the venue map on the event details screen). Use of Google Maps features and content is subject to the then-current versions of the Google Maps/Google Earth Additional Terms of Service ( https://maps.google.com/help/terms_maps/ ) and the Google Privacy Policy ( https://policies.google.com/privacy ).
 
 Please be aware that the Service Provider does not assume responsibility for certain aspects. Some functions of the Application require an active internet connection, which can be Wi-Fi or provided by your mobile network provider. The Service Provider cannot be held responsible if the Application does not function at full capacity due to lack of access to Wi-Fi or if you have exhausted your data allowance.
 
@@ -54,7 +59,7 @@ The Service Provider has **no tolerance for objectionable content**, including c
 
 The Service Provider may periodically update their Terms and Conditions. Therefore, you are advised to review this page regularly for any changes. The Service Provider will notify you of any changes by posting the new Terms and Conditions on this page.
 
-These terms and conditions are effective as of 2026-08-28
+These terms and conditions are effective as of 2026-11-29
 
 **Contact Us**
 

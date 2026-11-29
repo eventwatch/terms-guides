@@ -21,6 +21,11 @@ title: EventWatch アプリ 利用規約
 * [Google Play Services](https://policies.google.com/terms)
 * [Google Analytics for Firebase](https://www.google.com/analytics/terms/)
 * [Firebase Crashlytics](https://firebase.google.com/terms/crashlytics)
+* [Google マップ / Google Earth 追加利用規約](https://maps.google.com/help/terms_maps/)
+
+**Google マップの機能について**
+
+本アプリには、Google マップの機能とコンテンツが含まれます（イベントの詳細画面の会場の地図）。Google マップの機能とコンテンツの利用には、その時点の Google マップ / Google Earth 追加利用規約（ https://maps.google.com/help/terms_maps/ ）と Google のプライバシーポリシー（ https://policies.google.com/privacy ）が適用されます。
 
 サービスプロバイダは、特定の側面について責任を負わないことにご注意ください。本アプリの一部の機能には、Wi-Fiまたはお使いのモバイルネットワークプロバイダによって提供されるアクティブなインターネット接続が必要です。サービスプロバイダは、Wi-Fiへのアクセスがないために本アプリが完全に機能しない場合や、データ使用量が尽きた場合には責任を負いません。
 
@@ -54,7 +59,7 @@ Wi-Fiエリア外でアプリを使用する場合、お使いのモバイルネ
 
 サービスプロバイダは、定期的に利用規約を更新する場合があります。したがって、このページを定期的に確認して、変更を確認することをお勧めします。サービスプロバイダは、新しい利用規約をこのページに掲載することで変更を通知します。
 
-これらの利用規約は、2026年8月28日から有効です。
+これらの利用規約は、2026年11月29日から有効です。
 
 **お問い合わせ**
 

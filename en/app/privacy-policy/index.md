@@ -43,6 +43,14 @@ Organizers can also embed YouTube and Vimeo videos in an event description. Only
 
 Videos are shown in YouTube's privacy-enhanced mode (`youtube-nocookie.com`) and with Vimeo's do-not-track setting, but this does not mean that no cookies or similar data from these companies are used at all.
 
+For events whose organizer picked the venue with the place search on the posting form, the event page in the Application can show a map of the venue. The map is shown with Google's map features (the Maps SDK of Google Maps Platform) and is loaded when you press "Show map". When it is loaded, the following information is sent from your device to the recipient below.
+
+*   Information sent: the latitude and longitude of the venue being shown, your IP address, information about your device such as the operating system version, model, and manufacturer, the name and version of the Application, an identifier used by the map features, records of how the map is shown and used, and crash and performance records from within the map features
+*   Recipient: Google LLC (Google Maps Platform)
+*   Purpose: to show the map of the venue. The recipient also uses this information to provide, maintain, and improve Google's services, and its handling is governed by the Google Privacy Policy
+
+When you press "Open in Maps" on an event page, information identifying the venue (the venue name and address, and for a venue picked with the place search, its place ID or latitude and longitude) is passed to the map app on your device (Google Maps or Apple Maps). How the map app handles this information is governed by the respective company's privacy policy.
+
 Please note that the Application utilizes third-party services that have their own Privacy Policy about handling data. Below are the links to the Privacy Policy of the third-party service providers used by the Application:
 
 *   [Google Play Services](https://www.google.com/policies/privacy/)
@@ -51,6 +59,7 @@ Please note that the Application utilizes third-party services that have their o
 *   [Resend](https://resend.com/legal/privacy-policy) (emails the Service Provider sends to the contact details of a report; the recipient address, subject, and body are passed to it)
 *   [YouTube](https://policies.google.com/privacy) (videos in event descriptions; as described above, nothing is sent until you press the play button)
 *   [Vimeo](https://vimeo.com/privacy) (videos in event descriptions; as described above, nothing is sent until you press the play button)
+*   [Google Maps Platform](https://policies.google.com/privacy) (the venue map on event pages; as described above, it is loaded when you press "Show map")
 
 The Service Provider may disclose User Provided and Automatically Collected Information:
 
@@ -92,7 +101,7 @@ This Privacy Policy may be updated from time to time for any reason. The Service
 
 This privacy policy is effective as of 2024-07-17
 
-Last updated: 2026-11-02
+Last updated: 2026-11-29
 
 **Your Consent**
 
