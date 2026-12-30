@@ -35,13 +35,25 @@ For a better experience, while using the Application, the Service Provider may r
 
 Only aggregated, anonymized data is periodically transmitted to external services to aid the Service Provider in improving the Application and their service. The Service Provider may share your information with third parties in the ways that are described in this privacy statement. However, when the Service Provider replies by email to the contact details of a report, the recipient address, subject, and body are passed to an email delivery provider.
 
-Organizers can also embed YouTube and Vimeo videos in an event description. Only when you press the video's play button (such as "Play video") on an event page in the Application is the following information sent from your device to the recipients below. For these videos, nothing is sent to YouTube or Vimeo until you press it (not even the video thumbnail is loaded).
+Organizers can also embed YouTube and Vimeo videos in an event description. Videos are shown on event pages in the Application. When information is sent to an outside company differs between YouTube and Vimeo, and by the version of the Application.
+
+In versions of the Application later than 1.6.0, your device loads the thumbnail image of a YouTube video in an event description directly from YouTube's image server (`i.ytimg.com`). For this reason, when you open an event page that has a YouTube video, the following information is sent even before you press the play button.
+
+*   Information sent: your IP address, the type and version of the software the Application uses for network communication, and the video whose thumbnail image is shown
+*   Recipient: Google LLC (YouTube)
+*   Purpose: to show the video's thumbnail image. How the recipient handles this information is governed by its privacy policy listed below
+
+In version 1.6.0 and earlier of the Application, for YouTube videos in an event description, nothing is sent to YouTube until you press the play button (not even the thumbnail image is loaded).
+
+For Vimeo videos in an event description, in every version of the Application, nothing is sent to Vimeo until you press the play button (not even the thumbnail image is loaded).
+
+For both YouTube and Vimeo, when you press the video's play button (such as the thumbnail image or "Play video"), the following information is sent from your device to the recipients below.
 
 *   Information sent: your IP address, information about your device such as the operating system and the in-app browser, the video being played, a value identifying the Application (`https://app.eventwatch`) as the referrer, and cookies and similar data each company stores on your device
 *   Recipients: Google LLC (YouTube) and Vimeo.com, Inc. (Vimeo)
 *   Purpose: to play the video. How the recipients handle this information is governed by their privacy policies listed below
 
-Videos are shown in YouTube's privacy-enhanced mode (`youtube-nocookie.com`) and with Vimeo's do-not-track setting, but this does not mean that no cookies or similar data from these companies are used at all.
+The video player is shown in YouTube's privacy-enhanced mode (`youtube-nocookie.com`) or with Vimeo's do-not-track setting, but this does not mean that no cookies or similar data from these companies are used at all. The thumbnail images of YouTube videos are loaded from a different server than the player, so the privacy-enhanced mode does not apply to them.
 
 For events whose organizer picked the venue with the place search on the posting form, the event page in the Application can show a map of the venue. The map is shown with Google's map features (the Maps SDK of Google Maps Platform) and is loaded when you press "Show map". When it is loaded, the following information is sent from your device to the recipient below.
 
@@ -57,7 +69,7 @@ Please note that the Application utilizes third-party services that have their o
 *   [Google Analytics for Firebase](https://firebase.google.com/support/privacy)
 *   [Firebase Crashlytics](https://firebase.google.com/support/privacy/)
 *   [Resend](https://resend.com/legal/privacy-policy) (emails the Service Provider sends to the contact details of a report; the recipient address, subject, and body are passed to it)
-*   [YouTube](https://policies.google.com/privacy) (videos in event descriptions; as described above, nothing is sent until you press the play button)
+*   [YouTube](https://policies.google.com/privacy) (videos in event descriptions; as described above, in versions later than 1.6.0, the thumbnail image is loaded when you open the event page, and the player is loaded when you press the play button; in version 1.6.0 and earlier, nothing is sent until you press the play button)
 *   [Vimeo](https://vimeo.com/privacy) (videos in event descriptions; as described above, nothing is sent until you press the play button)
 *   [Google Maps Platform](https://policies.google.com/privacy) (the venue map on event pages; as described above, it is loaded when you press "Show map")
 
@@ -101,7 +113,7 @@ This Privacy Policy may be updated from time to time for any reason. The Service
 
 This privacy policy is effective as of 2024-07-17
 
-Last updated: 2026-11-29
+Last updated: 2026-12-30
 
 **Your Consent**
 
